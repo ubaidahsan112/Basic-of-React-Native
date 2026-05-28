@@ -1,0 +1,7 @@
+{
+  "path-intellisense.mappings": {
+    "@": "${workspaceRoot}/src"
+  },
+  "javascript.suggest.paths": true,
+  "typescript.suggest.paths": true
+}
